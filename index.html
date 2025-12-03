@@ -1,169 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap"
-      rel="stylesheet"
-    />
-
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
-      crossorigin="anonymous"
-    />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-  </head>
-  <body>
-    <div>
-      <div class="container mt-5">
-        <div class="text-center row align-items-end">
-          <div class="col">
-            <div class="border">
-              <div class="cs-bg-title text-white p-3">
-                <h1 class="level title-color pt-4">BEGINNER</h1>
-                <h4>$99 <span style="color: darkgray">Per month</span></h4>
-              </div>
-              <div>
-                <ul class="list-group list-group-flush">
-                  <li class="list-group-item p-3">
-                    <h2 class="title-color sub-title">Subtitle goes here</h2>
-                    <p class="sub-title-des">
-                      Subtitle second line goes here lorem ipsum *
-                    </p>
-                  </li>
-                  <li
-                    class="list-group-item list-group-item-secondary p-3 border-0 non-disabled"
-                  >
-                    Drop out ramen hustle
-                  </li>
-                  <li class="list-group-item p-3 border-0 non-disabled">
-                    Coworking viral landing
-                  </li>
-                  <li
-                    class="list-group-item text-decoration-line-through list-group-item-secondary p-3 border-0"
-                    style="color: #99a9b5"
-                  >
-                    Crush revenue traction
-                  </li>
-                  <li
-                    class="text-dis list-group-item text-decoration-line-through p-3 border-0"
-                    style="color: #99a9b5"
-                  >
-                    User base minimum viable
-                  </li>
-                  <li
-                    class="list-group-item text-decoration-line-through list-group-item-secondary p-3 border-0"
-                    style="color: #99a9b5"
-                  >
-                    Lorem ipsum dolor
-                  </li>
-                </ul>
-                <button class="m-5 btn-non-active"><b>ORDER</b></button>
-              </div>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Source+Sans+Pro:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="pricing-container">
+        <div class="pricing-card">
+            <div class="pricing-header">
+                <div class="plan-name">Beginner</div>
+                <div class="price">$99 <span class="per-month">Per month</span></div>
             </div>
-          </div>
-          <div class="col">
-            <div class="border position-relative">
-              <div
-                class="position-absolute top-0 start-50 translate-middle rounded-circle d-flex align-items-center justify-content-center border border-warning bg-warning text-dark"
-                style="width: 60px; height: 60px"
-              >
-                <b>NEW</b>
-              </div>
-              <div class="cs-bg-title text-white p-3">
-                <h1 class="level title-color pt-4">ADVANCED</h1>
-                <h4>$199 <span style="color: darkgray">Per month</span></h4>
-              </div>
-              <div>
-                <ul class="list-group list-group-flush">
-                  <li class="list-group-item p-3">
-                    <h2 class="title-color sub-title">Subtitle goes here</h2>
-                    <p class="sub-title-des">
-                      Subtitle second line goes here lorem ipsum *
-                    </p>
-                  </li>
-                  <li
-                    class="list-group-item list-group-item-secondary p-3 border-0 non-disabled"
-                  >
-                    Drop out ramen hustle
-                  </li>
-                  <li class="list-group-item p-3 border-0 non-disabled">
-                    Coworking viral landing
-                  </li>
-                  <li
-                    class="list-group-item text-decoration-line-through list-group-item-secondary p-3 border-0"
-                    style="color: #99a9b5"
-                  >
-                    Crush revenue traction
-                  </li>
-                  <li
-                    class="text-dis list-group-item text-decoration-line-through p-3 border-0"
-                    style="color: #99a9b5"
-                  >
-                    User base minimum viable
-                  </li>
-                  <li
-                    class="list-group-item text-decoration-line-through list-group-item-secondary p-3 border-0"
-                    style="color: #99a9b5"
-                  >
-                    Lorem ipsum dolor
-                  </li>
+            <div class="pricing-body">
+                <div class="subtitle">
+                    <div class="subtitle-main">Subtitle goes here</div>
+                    <div class="subtitle-secondary">Subtitle second line goes here lorem ipsum *</div>
+                </div>
+                <ul class="features-list">
+                    <li>Drop out ramen hustle</li>
+                    <li>Coworking viral landing</li>
+                    <li>Crush revenue traction</li>
+                    <li>User base minimum viable</li>
+                    <li>Lorem ipsum dolor</li>
                 </ul>
-                <button class="m-5 btn-non-active"><b>ORDER</b></button>
-              </div>
+                <button class="cta-button">ORDER</button>
             </div>
-          </div>
-          <div class="col">
-            <div class="border">
-              <div class="cs-bg-title text-white p-3">
-                <h1 class="level pt-4">ULTIMATE</h1>
-                <h4>$299 Per month</h4>
-                <p style="color: #5F727F;">The best price/quantity plan *</p>
-              </div>
-              <div>
-                <ul class="list-group list-group-flush">
-                  <li class="list-group-item p-3">
-                    <h2 class="title-color sub-title">Subtitle goes here</h2>
-                    <p class="sub-title-des">
-                      Subtitle second line goes here lorem ipsum *
-                    </p>
-                  </li>
-                  <li
-                    class="list-group-item list-group-item-secondary p-3 border-0 non-disabled"
-                  >
-                    Drop out ramen hustle
-                  </li>
-                  <li class="list-group-item p-3 border-0 non-disabled">
-                    Coworking viral landing
-                  </li>
-                  <li
-                    class="list-group-item list-group-item-secondary p-3 border-0 non-disabled"
-                  >
-                    Crush revenue traction
-                  </li>
-                  <li
-                    class="text-dis list-group-item p-3 border-0 non-disabled"
-                  >
-                    User base minimum viable
-                  </li>
-                  <li
-                    class="list-group-item list-group-item-secondary p-3 border-0 non-disabled"
-                  >
-                    Lorem ipsum dolor
-                  </li>
-                </ul>
-                <button class="m-5 btn-active"><b>ORDER</b></button>
-              </div>
-            </div>
-          </div>
         </div>
-      </div>
+
+        <div class="pricing-card">
+            <div class="new-badge position-absolute top-0 start-50 translate-middle">NEW</div>
+            <div class="pricing-header">
+                <div class="plan-name">Advanced</div>
+                <div class="price">$199 <span class="per-month">Per month</span></div>
+            </div>
+            <div class="pricing-body">
+                <div class="subtitle">
+                    <div class="subtitle-main">Subtitle goes here</div>
+                    <div class="subtitle-secondary">Subtitle second line goes here lorem ipsum *</div>
+                </div>
+                <ul class="features-list">
+                    <li>Drop out ramen hustle</li>
+                    <li>Coworking viral landing</li>
+                    <li>Crush revenue traction</li>
+                    <li>User base minimum viable</li>
+                    <li>Lorem ipsum dolor</li>
+                </ul>
+                <button class="cta-button">ORDER</button>
+            </div>
+        </div>
+
+        <div class="pricing-card featured">
+            <div class="pricing-header">
+                <div class="plan-name">Ultimate</div>
+                <div class="price">$299 Per month</div>
+                <div class="price-note">The best price/quantity plan *</div>
+            </div>
+            <div class="pricing-body">
+                <div class="subtitle">
+                    <div class="subtitle-main">Subtitle goes here</div>
+                    <div class="subtitle-secondary">Subtitle second line goes here lorem ipsum *</div>
+                </div>
+                <ul class="features-list featured">
+                    <li>Drop out ramen hustle</li>
+                    <li>Coworking viral landing</li>
+                    <li>Crush revenue traction</li>
+                    <li>User base minimum viable</li>
+                    <li>Lorem ipsum dolor</li>
+                </ul>
+                <button class="cta-button">ORDER</button>
+            </div>
+        </div>
     </div>
-  </body>
+</body>
 </html>

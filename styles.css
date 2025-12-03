@@ -131,66 +131,194 @@ table {
   border-spacing: 0;
 }
 
-.level {
-  font-family: Montserrat;
-  font-weight: 400;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Source Sans Pro", sans-serif;
+  background: #f5f5f5;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.pricing-container {
+  display: flex;
+  gap: 32px;
+  width: 1174px;
+  height: 707px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pricing-card {
+  background: white;
+  width: 366px;
+  border: 1px solid #dfe5e8;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card.featured {
+  border: 1px solid #393d50;
+  margin-top: 0;
+}
+
+.pricing-card:not(.featured) {
+  margin-top: 30px;
+}
+
+.pricing-header {
+  background: #393d50;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.pricing-card.featured .pricing-header {
+  height: 180px;
+}
+
+.plan-name {
+  font-family: "Montserrat", sans-serif;
   font-size: 36px;
-  leading-trim: NONE;
-  line-height: 50px;
   letter-spacing: 1.8px;
-  text-align: center;
-  vertical-align: middle;
   text-transform: uppercase;
-}
-.cs-bg-title {
-  background-color: #393d50;
-}
-
-.title-color {
   color: #00bcd4;
+  margin-bottom: 5px;
 }
 
-.sub-title {
-  font-weight: 400;
+.pricing-card.featured .plan-name {
+  color: #ffffff;
+}
+
+.price {
   font-size: 24px;
-  leading-trim: NONE;
-  line-height: 37px;
-  letter-spacing: 0px;
-  text-align: center;
-  vertical-align: middle;
+  color: #ffffff;
+  margin-bottom: 5px;
 }
 
-.sub-title-des {
-  font-family: Source Sans Pro;
-  font-weight: 400;
+.price-note {
   font-size: 14px;
-  leading-trim: NONE;
-  line-height: 25px;
-  letter-spacing: 0px;
+  color: #5f727f;
   text-align: center;
-  vertical-align: middle;
+}
+
+.new-badge {
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffc107;
+    color: #212529;
+    width: 60px;
+    height: 60px;
+    font-weight: bold;
+}
+
+.pricing-body {
+  padding: 30px 0px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.subtitle-main {
+  font-size: 24px;
+  color: #00bcd4;
+  margin-bottom: 5px;
+}
+
+.subtitle-secondary {
+  font-size: 14px;
   color: #99a9b5;
 }
 
-
-.non-disabled{
-    color:#5F727F !important;
+.features-list {
+  list-style: none;
+  margin-bottom: 30px;
+  flex-grow: 1;
 }
 
-.btn-active{
-    font-family: Montserrat ;
-    background-color: #00BCD4 ;
-    padding: 10px 30px 10px 30px ;
-    border-radius: 3px ;
-    border: none ;
-    color: white ;
+.features-list li {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 16px;
+  color: #5f727f;
 }
 
-.btn-non-active{
-    font-family: Montserrat ;
-    background-color: white ;
-    padding: 10px 30px 10px 30px ;
-    border-radius: 3px ;
-    border: 2px solid #00BCD4 ;
-    color: #00BCD4 ;
+.features-list li:nth-child(odd) {
+  background: #f4f6f7;
+}
+
+.features-list:not(.featured) li:nth-last-child(-n + 3) {
+  text-decoration: line-through;
+}
+
+.cta-button {
+  display: block;
+  width: 118px;
+  height: 40px;
+  margin: 0 auto;
+  border: 2px solid #00bcd4;
+  background: transparent;
+  color: #00bcd4;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+  background: #00bcd4;
+  color: white;
+}
+
+.pricing-card.featured .cta-button {
+  background: #00bcd4;
+  color: white;
+  border: none;
+}
+
+.pricing-card.featured .cta-button:hover {
+  background: #00acc1;
+}
+
+@media (max-width: 1200px) {
+  .pricing-container {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-card {
+    width: 100%;
+    max-width: 366px;
+    margin-top: 20px !important;
+  }
+
+  .pricing-card.featured {
+    margin-top: 20px !important;
+  }
+}
+
+.per-month {
+  color: #99a9b5;
 }
